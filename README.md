@@ -31,6 +31,7 @@
 git clone https://github.com/irvik00/Homework_11
 cd Homework_11
 chmod +x poc.py
+```
 
 ## Базовая симуляция
 python3 poc.py https://example.com
